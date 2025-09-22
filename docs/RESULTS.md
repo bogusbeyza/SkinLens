@@ -17,7 +17,7 @@
 | **Validation Accuracy** | %62.46 |
 | **Training Accuracy** | %58.31 |
 | **En İyi Epoch** | 3 |
-| **Total Eğitim Süresi** | ~15 dakika |
+| **Total Eğitim Süresi** | ~30 dakika |
 | **Model Boyutu** | 9.7 MB |
 | **Parametreler** | 3.2M (trainable: 7,007) |
 
@@ -132,7 +132,7 @@ Batch Size 64: Memory hatası
 
 | Model | Accuracy | Eğitim Süresi | Model Boyutu | Kararlılık | Önerilen |
 |-------|----------|---------------|--------------|------------|----------|
-| **MobileNetV2 (Orijinal)** | %62.46 | 15 dk | 9.7 MB | ⭐⭐⭐⭐⭐ | ✅ |
+| **MobileNetV2 (Orijinal)** | %62.46 | 30 dk | 9.7 MB | ⭐⭐⭐⭐⭐ | ✅ |
 | **MobileNetV2 Enhanced** | %60.31 | 45 dk | 9.7 MB | ⭐⭐⭐ | ❌ |
 | **EfficientNetB3** | %56.12 | 60 dk | 41.1 MB | ⭐⭐ | ❌ |
 
